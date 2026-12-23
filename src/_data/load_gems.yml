@@ -1,17 +1,17 @@
 # these are paths relative to home directory (~)
 
 # monorepo:
-- BRIDGETOWN/bridgetown/bridgetown
-- BRIDGETOWN/bridgetown/bridgetown-builder
-- BRIDGETOWN/bridgetown/bridgetown-core
-- BRIDGETOWN/bridgetown/bridgetown-foundation
-- BRIDGETOWN/bridgetown/bridgetown-paginate
-- BRIDGETOWN/bridgetown/bridgetown-routes
+- CODESHOP/BRIDGETOWN/bridgetown/bridgetown
+- CODESHOP/BRIDGETOWN/bridgetown/bridgetown-builder
+- CODESHOP/BRIDGETOWN/bridgetown/bridgetown-core
+- CODESHOP/BRIDGETOWN/bridgetown/bridgetown-foundation
+- CODESHOP/BRIDGETOWN/bridgetown/bridgetown-paginate
+- CODESHOP/BRIDGETOWN/bridgetown/bridgetown-routes
 
 # plugins:
-- BRIDGETOWN/bridgetown_sequel
-- BRIDGETOWN/bridgetown-feed
-- BRIDGETOWN/bridgetown-lit-renderer
-- BRIDGETOWN/bridgetown-seo-tag
-- BRIDGETOWN/rubocop-bridgetown
-- BRIDGETOWN/WILLAMETTE/willamette
+- CODESHOP/BRIDGETOWN/bridgetown_sequel
+- CODESHOP/BRIDGETOWN/bridgetown-feed
+- CODESHOP/BRIDGETOWN/bridgetown-lit-renderer
+- CODESHOP/BRIDGETOWN/bridgetown-seo-tag
+- CODESHOP/BRIDGETOWN/rubocop-bridgetown
+- CODESHOP/BRIDGETOWN/WILLAMETTE/willamette
